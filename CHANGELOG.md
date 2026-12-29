@@ -1,5 +1,33 @@
 # Changelog
 
+## v1.3.1
+
+Released on 2026-12-22.
+
+### Bug Fixes
+
+- use the target branch in pull request previews ([f7963f9](https://github.com/zero-release/zero-release/commit/f7963f92ecd1732e64ee096dbc6474019c541a91))
+
+### Other Changes
+
+- Merge pull request #15 from zero-release/fix/pull-request-preview ([5134d3e](https://github.com/zero-release/zero-release/commit/5134d3e74e078e15add74f73c6fe67f6fb6872c9))
+
+[Compare changes](https://github.com/zero-release/zero-release/compare/v1.3.0...v1.3.1)
+
+## v1.3.0
+
+Released on 2026-12-22.
+
+### Features
+
+- make interrupted releases recoverable and version detection stricter ([9077457](https://github.com/zero-release/zero-release/commit/90774577e51a473662e1e18e11e7e9afbd9bfb6a))
+
+### Other Changes
+
+- Merge pull request #13 from zero-release/fix/release-reliability ([f440fbf](https://github.com/zero-release/zero-release/commit/f440fbf94f5d3f9670eca51bbd10099f82cf221d))
+
+[Compare changes](https://github.com/zero-release/zero-release/compare/v1.2.2...v1.3.0)
+
 ## v1.2.2
 
 Released on 2026-05-21.

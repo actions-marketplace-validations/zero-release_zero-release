@@ -3,8 +3,11 @@ ZERO_RELEASE_BIN="$PROJECT_ROOT/bin/zero-release"
 
 clear_github_actions_env() {
   unset GITHUB_EVENT_NAME
+  unset GITHUB_RUN_ATTEMPT
+  unset ZERO_RELEASE_RESUME
   unset GITHUB_HEAD_REPO_FORK
   unset GITHUB_HEAD_REF
+  unset GITHUB_BASE_REF
   unset GITHUB_REF_NAME
   unset GITHUB_OUTPUT
   unset GITHUB_REPOSITORY

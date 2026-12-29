@@ -8,6 +8,8 @@ nav_order: 6
 
 zero-release uses Conventional Commit style messages to decide whether a release is needed and which SemVer bump to apply.
 
+![Starting from 1.4.2, a fix creates 1.4.3, a feat creates 1.5.0, and a breaking change creates 2.0.0]({{ site.baseurl }}/assets/images/versions.svg)
+
 ## Defaults
 
 | Commit pattern | Release type |
@@ -16,7 +18,7 @@ zero-release uses Conventional Commit style messages to decide whether a release
 | `fix:` / `fix(scope):` | `patch` |
 | `perf:` / `perf(scope):` | `patch` |
 | `type!:` / `type(scope)!:` | `major` |
-| `BREAKING CHANGE` / `BREAKING-CHANGE` | `major` |
+| `BREAKING CHANGE:` / `BREAKING-CHANGE:` at the start of a line | `major` |
 | `chore:` / `docs:` / `test:` | no release |
 | `major:` | no release by default |
 
@@ -25,8 +27,8 @@ zero-release uses Conventional Commit style messages to decide whether a release
 Breaking changes are detected from:
 
 ```text
-BREAKING CHANGE
-BREAKING-CHANGE
+BREAKING CHANGE: description
+BREAKING-CHANGE: description
 feat!: message
 feat(scope)!: message
 fix!: message

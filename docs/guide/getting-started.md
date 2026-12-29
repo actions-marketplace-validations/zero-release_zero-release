@@ -29,7 +29,7 @@ The core CLI expects:
 
 | Requirement | Why |
 |---|---|
-| Bash | Runs the CLI and plugin hooks |
+| Bash 4.4 or later | Runs the CLI and plugin hooks. GitHub-hosted Ubuntu runners include it; macOS includes an older version |
 | Git | Reads commits, tags, branches, and creates release tags |
 | Standard Unix tools | Used for text processing and shell operations |
 
@@ -50,6 +50,8 @@ export PATH="$PWD/bin:$PATH"
 zero-release --dry-run
 ```
 
+![Dry run output showing next version 1.5.0 and its release notes]({{ site.baseurl }}/assets/images/dry-run.svg)
+
 Dry-run mode analyzes the release that would be produced without creating commits, tags, pushes, network calls, or file modifications.
 
 ## Recommended first workflow
@@ -60,11 +62,13 @@ For most projects, start with:
 - uses: zero-release/zero-release@v1
   id: release
   with:
-    plugins: "release-notes,changelog,package-json,github-release"
+    plugins: "release-notes,github-release"
     branches: "main"
 ```
 
-This setup generates release notes, updates `CHANGELOG.md`, updates a top-level `package.json` version if present, creates and pushes the Git tag, and publishes a GitHub Release.
+This setup generates release notes, creates and pushes the Git tag, and publishes a GitHub Release. It works for any project and does not change files.
+
+To also keep a `CHANGELOG.md` or a `package.json` version in the repository, see [Committing release files]({{ site.baseurl }}/guide/github-actions/#committing-release-files).
 
 ## Configuration model
 
